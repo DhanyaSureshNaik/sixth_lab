@@ -1,0 +1,10 @@
+__pycache__/
+*.py[cod]
+.venv/
+logs/
+dags/model/*.sav
+dags/model/*.pkl
+.env
+.DS_Store
+.idea/
+.vscode/
