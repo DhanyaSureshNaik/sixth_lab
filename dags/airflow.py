@@ -45,7 +45,7 @@ build_save_model_task = PythonOperator(
 evaluate_model_task = PythonOperator(
     task_id="evaluate_model_task",
     python_callable=evaluate_model,
-    op_args=["model.sav", build_save_model_task.output],
+    op_args=[build_save_model_task.output, "model.sav"],
     dag=dag,
 )
 
